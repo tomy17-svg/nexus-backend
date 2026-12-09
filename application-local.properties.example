@@ -1,0 +1,10 @@
+# Copia este archivo como "application-local.properties" (está en .gitignore)
+# y ponlo en la carpeta raíz del backend, junto al pom.xml.
+spring.datasource.url=jdbc:oracle:thin:@//localhost:1521/XEPDB1
+spring.datasource.username=system
+spring.datasource.password=TU_CLAVE_DE_ORACLE
+
+# Generar con openssl rand -base64 32 (o PowerShell según README).
+nexus.jwt.secret=REEMPLAZAR_POR_SECRETO_BASE64
+nexus.admin.email=admin.nexus@gmail.com
+nexus.admin.password=REEMPLAZAR
